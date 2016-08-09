@@ -9,16 +9,17 @@
 
 ### 1.	Application Features 
 
-1.1 Create/Edit/Delete Basic Alarm
-1.2 Create/Edit/Delete Location Based Alarm
-1.3.	Create/Edit/Delete Reminder Based Alarms for specific Calendar Events
-1.4.	Dismiss Alarms by swiping or shaking the phone
-1.5.	Snooze Alarm by flipping Phone
-1.6.	Allow user to set Alarm sound
-1.7.	UI Features
-1.7.1.	Should allow you to create an Alarm
-1.7.2.	Should allow you to delete an Alarm
-1.7.3.	Should display the current time
+Create/Edit/Delete Basic Alarm
+Create/Edit/Delete Location Based Alarm
+Create/Edit/Delete Reminder Based Alarms for specific Calendar Events
+Dismiss Alarms by swiping or shaking the phone
+Snooze Alarm by flipping Phone
+Allow user to set Alarm sound
+
+UI Features
+Should allow you to create an Alarm
+Should allow you to delete an Alarm
+Should display the current time
 
 ### 2.	Feature Alignment with Android Technology 
 2.1 Android App Framework
